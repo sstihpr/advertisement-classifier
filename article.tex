@@ -106,7 +106,7 @@
 L_{\mathrm{multi}} = -\frac{1}{NK}
 \sum_{i=1}^{N}\sum_{j=1}^{K}
 \Big[ & y_{ij}^{(\mathrm{multi})}\ln p_{ij}^{(\mathrm{multi})} \\
-& + (1-y_{ij}^{(\mathrm{multi})})
+\qquad + (1-y_{ij}^{(\mathrm{multi})})
 \ln(1-p_{ij}^{(\mathrm{multi})}) \Big].
 \end{aligned}
 \label{eq:multi-loss}
@@ -119,7 +119,7 @@ L_{\mathrm{multi}} = -\frac{1}{NK}
 L_{\mathrm{binary}} = -\frac{1}{N}
 \sum_{i=1}^{N}
 \Big[ & y_i^{(\mathrm{binary})}\ln p_i^{(\mathrm{binary})} \\
-& + (1-y_i^{(\mathrm{binary})})
+\qquad + (1-y_i^{(\mathrm{binary})})
 \ln(1-p_i^{(\mathrm{binary})}) \Big].
 \end{aligned}
 \label{eq:binary-loss}
