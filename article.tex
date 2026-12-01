@@ -102,26 +102,26 @@
 
 Для обучения обеих задач используется бинарная кросс-энтропия с логитами (BCEWithLogitsLoss). Функция потерь многометочной классификации определяется следующим образом:
 \begin{equation}
-\begin{aligned}
+\begin{gathered}
 L_{\mathrm{multi}} = -\frac{1}{NK}
 \sum_{i=1}^{N}\sum_{j=1}^{K}
-\Big[ & y_{ij}^{(\mathrm{multi})}\ln p_{ij}^{(\mathrm{multi})} \\
-\qquad + (1-y_{ij}^{(\mathrm{multi})})
+\Big[ y_{ij}^{(\mathrm{multi})}\ln p_{ij}^{(\mathrm{multi})} \\
++ (1-y_{ij}^{(\mathrm{multi})})
 \ln(1-p_{ij}^{(\mathrm{multi})}) \Big].
-\end{aligned}
+\end{gathered}
 \label{eq:multi-loss}
 \end{equation}
 где $N$~--- количество объявлений, $y_{ij}^{(\mathrm{multi})}$~--- истинная метка наличия дополнительной микрокатегории, а $p_{ij}^{(\mathrm{multi})}$~--- предсказанная вероятность её наличия.
 
 Функция потерь бинарной классификации имеет вид:
 \begin{equation}
-\begin{aligned}
+\begin{gathered}
 L_{\mathrm{binary}} = -\frac{1}{N}
 \sum_{i=1}^{N}
-\Big[ & y_i^{(\mathrm{binary})}\ln p_i^{(\mathrm{binary})} \\
-\qquad + (1-y_i^{(\mathrm{binary})})
+\Big[ y_i^{(\mathrm{binary})}\ln p_i^{(\mathrm{binary})} \\
++ (1-y_i^{(\mathrm{binary})})
 \ln(1-p_i^{(\mathrm{binary})}) \Big].
-\end{aligned}
+\end{gathered}
 \label{eq:binary-loss}
 \end{equation}
 где $y_i^{(\mathrm{binary})}$~--- истинная метка необходимости разделения объявления, а $p_i^{(\mathrm{binary})}$~--- предсказанная вероятность.
